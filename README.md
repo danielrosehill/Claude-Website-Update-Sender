@@ -1,5 +1,9 @@
 # Claude Website Update Sender
 
+[![Claude Code](https://img.shields.io/badge/Claude_Code-Enabled-8A2BE2)](https://claude.com/claude-code)
+[![Claude Code Projects](https://img.shields.io/badge/Claude_Code-Projects_Index-blue)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
+[![Master Index](https://img.shields.io/badge/GitHub-Master_Index-green)](https://github.com/danielrosehill/Github-Master-Index)
+
 A Claude Code workflow for automatically sending polished update emails to colleagues about website changes and deployments.
 
 ## Purpose
@@ -21,3 +25,7 @@ Use the subagent or slash command to draft, review, and send update emails based
 - **.claude/commands/**: Slash command for quick access
 - **mgmt/templates/**: Email HTML templates (to be created)
 - **outputs/hitl/email-drafts/**: Draft emails for review (to be created)
+
+---
+
+To view an index of my Claude Code related projects, [click here](https://github.com/danielrosehill/Claude-Code-Repos-Index)
