@@ -2,7 +2,7 @@
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Enabled-8A2BE2)](https://claude.com/claude-code)
 [![Claude Code Projects](https://img.shields.io/badge/Claude_Code-Projects_Index-blue)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
-[![Master Index](https://img.shields.io/badge/GitHub-Master_Index-green)](https://github.com/danielrosehill/Github-Master-Index)
+[![Master Index](https://img.shields.io/badge/GitHub-Master_Index-green)](https://github.com/danielrosehill/Start-Here)
 
 A Claude Code workflow for automatically sending polished update emails to colleagues about website changes and deployments.
 
